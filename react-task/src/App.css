@@ -1,0 +1,16 @@
+*{
+     font-family: "Poppins", sans-serif;
+
+}
+
+.contanct_list{
+    background-color: rgb(212, 204, 204);
+    padding: 12px;
+    border-radius: 5px;
+    margin: 4px;
+}
+.contact_adder input{
+    margin: 4px;
+    padding: 5px;
+    
+}
